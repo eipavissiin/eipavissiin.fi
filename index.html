@@ -4,46 +4,95 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Eipä Vissiin! 2027 — Save the date</title>
-<meta name="description" content="Eipä Vissiin! 2027 järjestetään lauantaina 11.9.2027 Tukikohdassa Oulussa.">
+<title>Eipä Vissiin! Tipat on! — Toppila Klubi 8.–9.1.2027</title>
+<meta name="description" content="Eipä Vissiin! Tipat on! Toppila Klubilla Oulussa pe–la 8.–9.1.2027. Tornion syntymättömät ministerit, Pahennustakki, Trischloss, AR Visio ja muut.">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Eipä Vissiin! 2027 — Save the date">
-<meta property="og:description" content="Lauantaina 11.9.2027, Tukikohta, Oulu.">
+<meta property="og:title" content="Eipä Vissiin! Tipat on!">
+<meta property="og:description" content="Toppila Klubi, Oulu · pe–la 8.–9.1.2027">
 <meta property="og:locale" content="fi_FI">
 <meta property="og:url" content="https://eipavissiin.fi/">
 <!-- Absoluuttinen URL: suhteellista polkua ei ratkaista luotettavasti. -->
-<meta property="og:image" content="https://eipavissiin.fi/assets/social/og-image.png">
+<meta property="og:image" content="https://eipavissiin.fi/assets/social/tipat-on-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
+<meta name="theme-color" content="#fbc012">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/social/apple-touch-icon.png">
 
-<!-- Otsikkofontti on repossa. Esiladataan, koska se on sivun ainoa
-     kuva-arvoinen elementti eikä sen haluta saapuvan viimeisenä. -->
-<link rel="preload" href="/fonts/great-vibes-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/save-the-date.css">
+<link rel="preload" href="/fonts/bagel-fat-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fraunces-black-soft-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/tipat-on.css">
 </head>
 
 <body>
 
-<main class="card">
-  <p class="card__host">Eipä Vissiin!</p>
+<!-- Nenä ja pisara: julisteen kuvasta leikattu läpinäkyvä kuva.
+     Kuvan ylä- ja oikea reuna ovat "julisteen reunaa", joten se on aina
+     kiinni sivun ylä- ja oikeassa reunassa. -->
+<img class="nose"
+     src="/assets/tipat-on/figure.webp" width="571" height="1024"
+     alt="Piirretty nenä, josta roikkuu pisara. Pisarassa lukee: Tipat on.">
 
-  <h1 class="card__save" lang="en">Save the date</h1>
+<main class="page">
 
-  <p class="rule" aria-hidden="true"><span class="rule__gem"></span></p>
+  <header class="hero">
+    <h1 class="title">
+      <span class="title__main">Eipä Vissiin!</span>
+      <span class="title__sub">Tipat on!</span>
+    </h1>
 
-  <p class="card__date"><time datetime="2027-09-11">11.9.2027</time></p>
+    <p class="when">
+      <span class="when__place">Toppila Klubi</span>
+      <span class="when__date"><time datetime="2027-01-08">8.</time>–<time datetime="2027-01-09">9.1.2027</time></span>
+    </p>
+    <p class="when__days">Perjantai–lauantai · Oulu</p>
 
-  <p class="card__place">Tukikohta · Oulu</p>
+    <p class="cta">
+      <a class="btn btn--tickets" href="https://liput.toppilaklubi.com/events/eipa-vissiin-tipat-on-2027-01-08">Osta liput</a>
+      <a class="btn btn--fb" href="https://www.facebook.com/events/1702121791625568">Facebook-tapahtuma</a>
+    </p>
+  </header>
+
+  <section class="lineup" aria-labelledby="h-lineup">
+    <h2 id="h-lineup" class="lineup__title">Aikataulu</h2>
+    <!-- Linkeistä on poistettu jakolinkkien seurantaparametrit (si=, bqrl=). -->
+
+    <div class="day">
+      <h3 class="day__title">Perjantai <time datetime="2027-01-08">8.1.</time></h3>
+      <ol class="lineup__list">
+        <li><time datetime="2027-01-08T20:00">20.00</time> <a href="https://soundcloud.com/ennui-793300327/sets/sisaeltoevaroitus">Ennui x Haamu-Olli</a></li>
+        <li><time datetime="2027-01-08T21:00">21.00</time> <a href="https://ministerit.fi">Tornion syntymättömät ministerit</a></li>
+        <li><time datetime="2027-01-08T22:00">22.00</time> <a href="https://www.instagram.com/ar_visiomusic/">AR Visio</a></li>
+        <li><time datetime="2027-01-08T23:00">23.00</time> <a href="https://pahennustakki.fi">Pahennustakki</a></li>
+      </ol>
+    </div>
+
+    <div class="day">
+      <h3 class="day__title">Lauantai <time datetime="2027-01-09">9.1.</time></h3>
+      <ol class="lineup__list">
+        <li><time datetime="2027-01-09T19:00">19.00</time> <a href="https://www.instagram.com/veetinevasaari_band/">Veeti Nevasaari</a></li>
+        <li><time datetime="2027-01-09T20:00">20.00</time> <a href="https://linktr.ee/PiehinginPRKL">Piehingin Perkele</a></li>
+        <li><time datetime="2027-01-09T21:00">21.00</time> <a href="https://www.instagram.com/trischloss">Trischloss</a></li>
+        <li><time datetime="2027-01-09T22:00">22.00</time> <a href="https://linktr.ee/jannite">Jännite</a></li>
+        <li><time datetime="2027-01-09T23:00">23.00</time> <a href="https://huoneensyyllisinmi.es/">Huoneen syyllisin mies</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>
+      <a href="https://instagram.com/eipavissiinfestival">Instagram @eipavissiinfestival</a>
+    </p>
+    <p>
+      Syyskuussa: <a href="/2027/">Eipä Vissiin! 2027 · 11.9.2027 Tukikohta →</a><br>
+      <a href="/2026/">Vuoden 2026 festari →</a>
+    </p>
+  </footer>
+
 </main>
-
-<p class="archive">
-  <a href="/2026/">Vuoden 2026 festari →</a>
-</p>
 
 </body>
 </html>
